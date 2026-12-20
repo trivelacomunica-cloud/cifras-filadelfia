@@ -1,0 +1,1413 @@
+{
+  "musicas": [
+    {
+      "id": "a-chegada-do-messias",
+      "titulo": "A Chegada do Messias",
+      "arquivo": "A Chegada do Messias.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "a-criacao-e-seu-criador",
+      "titulo": "A Criação e Seu Criador",
+      "arquivo": "A Criação e Seu Criador.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "a-cristo-seja-a-gloria",
+      "titulo": "A Cristo seja a glória",
+      "arquivo": "A Cristo seja a glória.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "a-dor-de-lazaro",
+      "titulo": "A Dor de Lázaro",
+      "arquivo": "A Dor de Lázaro.txt",
+      "tomBase": "C",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "a-ele-a-gloria",
+      "titulo": "A Ele a Glória",
+      "arquivo": "A Ele a Glória.txt",
+      "tomBase": "Em"
+    },
+    {
+      "id": "a-fe",
+      "titulo": "A Fé",
+      "arquivo": "A Fé.txt",
+      "tomBase": "C",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "a-forca-do-perdao",
+      "titulo": "A Força do Perdão",
+      "arquivo": "A Força do Perdão.txt",
+      "tomBase": "G",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "a-igreja-em-adoracao",
+      "titulo": "A Igreja em Adoração",
+      "arquivo": "A Igreja em Adoração.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "a-melhor-escolha",
+      "titulo": "A Melhor Escolha",
+      "arquivo": "A Melhor Escolha.txt",
+      "tomBase": "D",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "a-minha-vida-e-do-mestre",
+      "titulo": "A Minha vida é do Mestre",
+      "arquivo": "A Minha vida é do Mestre.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "a-revelacao-de-deus",
+      "titulo": "A Revelação de Deus",
+      "arquivo": "A Revelação de Deus.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "a-revelacao-de-deus-segunda-musica",
+      "titulo": "A Revelação de Deus (Segunda música)",
+      "arquivo": "A Revelação de Deus (Segunda música).txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "aclame-ao-senhor",
+      "titulo": "Aclame ao Senhor",
+      "arquivo": "Aclame ao Senhor.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "acoes-de-gracas",
+      "titulo": "Ações de Graças",
+      "arquivo": "Ações de Graças.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "acoes-de-gracas-e-suplica",
+      "titulo": "Ações de Graças e Súplica",
+      "arquivo": "Ações de Graças e Súplica.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "acoes-de-gracas-e-suplica-segunda-musica",
+      "titulo": "Ações de Graças e Súplica (Segunda música)",
+      "arquivo": "Ações de Graças e Súplica (Segunda música).txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "acordo",
+      "titulo": "Acordo",
+      "arquivo": "Acordo.txt",
+      "tomBase": "D",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "adoracao-a-trindade",
+      "titulo": "Adoração à Trindade",
+      "arquivo": "Adoração à Trindade.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "adoracao-ao-cordeiro-vencedor",
+      "titulo": "Adoração ao Cordeiro Vencedor",
+      "arquivo": "Adoração ao Cordeiro Vencedor.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "adoracao-ao-criador-e-salvador",
+      "titulo": "Adoração ao Criador e Salvador",
+      "arquivo": "Adoração ao Criador e Salvador.txt",
+      "tomBase": "F#"
+    },
+    {
+      "id": "adoracao-ao-nosso-deus-sustentador",
+      "titulo": "Adoração ao Nosso Deus Sustentador",
+      "arquivo": "Adoração ao Nosso Deus Sustentador.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "adoracao-e-suplica",
+      "titulo": "Adoração e Súplica",
+      "arquivo": "Adoração e Súplica.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "adorar-a-deus",
+      "titulo": "Adorar a Deus",
+      "arquivo": "Adorar a Deus.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "adore-videira",
+      "titulo": "Adore Videira",
+      "arquivo": "Adore Videira.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "ah-jesus-coracao-igual-ao-teu",
+      "titulo": "Ah Jesus - Coração Igual ao teu",
+      "arquivo": "Ah Jesus - Coração Igual ao teu.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "ajuntamento",
+      "titulo": "Ajuntamento",
+      "arquivo": "Ajuntamento.txt",
+      "tomBase": "C",
+      "artista": "Jorge Camargo"
+    },
+    {
+      "id": "alegrei-me-quando-disseram",
+      "titulo": "Alegrei-me Quando Disseram",
+      "arquivo": "Alegrei-me Quando Disseram.txt",
+      "tomBase": "F",
+      "artista": "Igreja Batista Nova Jerusalém"
+    },
+    {
+      "id": "alegria-e-gratidao",
+      "titulo": "Alegria e Gratidão",
+      "arquivo": "Alegria e Gratidão.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "aleluia-ao-deus-trino",
+      "titulo": "Aleluia ao Deus Trino",
+      "arquivo": "Aleluia ao Deus Trino.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "alem-do-rio-azul",
+      "titulo": "Além do rio azul",
+      "arquivo": "Além do rio azul.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "alfa-e-omega",
+      "titulo": "Alfa e Ômega",
+      "arquivo": "Alfa e Ômega.txt",
+      "tomBase": "F"
+    },
+    {
+      "id": "alfa-e-omega-bm",
+      "titulo": "Alfa e Ômega (Bm)",
+      "arquivo": "Alfa e Ômega (Bm).txt",
+      "tomBase": "Bm",
+      "artista": "Asaph Borba"
+    },
+    {
+      "id": "alguem-como-eu",
+      "titulo": "Alguém Como Eu",
+      "arquivo": "Alguém Como Eu.txt",
+      "tomBase": "A",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "altos-louvores",
+      "titulo": "Altos louvores",
+      "arquivo": "Altos louvores.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "amem-quadruplo",
+      "titulo": "Amém quádruplo",
+      "arquivo": "Amém quádruplo.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "amem-setuplo",
+      "titulo": "Amém sétuplo",
+      "arquivo": "Amém sétuplo.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "amem-triplice",
+      "titulo": "Amém tríplice",
+      "arquivo": "Amém tríplice.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "amolece-meu-coracao",
+      "titulo": "Amolece Meu Coração",
+      "arquivo": "Amolece Meu Coração.txt",
+      "tomBase": "G",
+      "artista": "Jorge Camargo"
+    },
+    {
+      "id": "amor-e-gratidao",
+      "titulo": "Amor e Gratidão",
+      "arquivo": "Amor e Gratidão.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "amor-sem-fim",
+      "titulo": "Amor Sem Fim",
+      "arquivo": "Amor Sem Fim.txt",
+      "tomBase": "C",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "ao-sentir",
+      "titulo": "Ao Sentir",
+      "arquivo": "Ao Sentir.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "as-cartas",
+      "titulo": "As Cartas",
+      "arquivo": "As Cartas.txt",
+      "tomBase": "B",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "autor-da-minha-fe",
+      "titulo": "Autor da minha fé",
+      "arquivo": "Autor da minha fé.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "bencaos-que-nao-tem-fim",
+      "titulo": "Bênçãos Que Não Têm Fim",
+      "arquivo": "Bênçãos Que Não Têm Fim.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "bendize",
+      "titulo": "Bendize",
+      "arquivo": "Bendize.txt",
+      "tomBase": "D",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "bendize-hagios",
+      "titulo": "Bendize - Hágios",
+      "arquivo": "Bendize - Hágios.txt",
+      "tomBase": "E",
+      "artista": "Hágios"
+    },
+    {
+      "id": "bom-estarmos-aqui",
+      "titulo": "Bom estarmos aqui",
+      "arquivo": "Bom estarmos aqui.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "cancao-da-alvorada",
+      "titulo": "Canção da Alvorada",
+      "arquivo": "Canção da Alvorada.txt",
+      "tomBase": "E",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "cancoes-meia-noite",
+      "titulo": "Canções Meia-Noite",
+      "arquivo": "Canções Meia-Noite.txt",
+      "tomBase": "A",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "cantai-ao-senhor",
+      "titulo": "Cantai ao Senhor",
+      "arquivo": "Cantai ao Senhor.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "cantico-ao-salvador",
+      "titulo": "Cântico ao Salvador",
+      "arquivo": "Cântico ao Salvador.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "carrossel-dos-excluidos",
+      "titulo": "Carrossel dos Excluídos",
+      "arquivo": "Carrossel dos Excluídos.txt",
+      "tomBase": "G",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "carvalhos-de-justica",
+      "titulo": "Carvalhos de Justiça",
+      "arquivo": "Carvalhos de Justiça.txt",
+      "tomBase": "G",
+      "artista": "Hágios"
+    },
+    {
+      "id": "celebracao-de-nosso-rei-e-sustentador",
+      "titulo": "Celebração de Nosso Rei e Sustentador",
+      "arquivo": "Celebração de Nosso Rei e Sustentador.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "cicatrizes",
+      "titulo": "Cicatrizes",
+      "arquivo": "Cicatrizes.txt",
+      "tomBase": "Am"
+    },
+    {
+      "id": "clama-israel",
+      "titulo": "Clama Israel",
+      "arquivo": "Clama Israel.txt",
+      "tomBase": "C",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "como-a-corsa",
+      "titulo": "Como a Corsa",
+      "arquivo": "Como a Corsa.txt",
+      "tomBase": "D",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "consagracao-seja-o-meu-canto",
+      "titulo": "Consagração (Seja o Meu Canto)",
+      "arquivo": "Consagração (Seja o Meu Canto).txt",
+      "tomBase": "G",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "conta-as-bencaos",
+      "titulo": "Conta as Bençãos",
+      "arquivo": "Conta as Bençãos.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "contemplacao",
+      "titulo": "Contemplação",
+      "arquivo": "Contemplação.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "convite-ao-louvor",
+      "titulo": "Convite ao Louvor",
+      "arquivo": "Convite ao Louvor.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "convite-ao-louvor-segunda-musica",
+      "titulo": "Convite ao Louvor (Segunda música)",
+      "arquivo": "Convite ao Louvor (Segunda música).txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "cordeiro-de-deus",
+      "titulo": "Cordeiro de Deus",
+      "arquivo": "Cordeiro de Deus.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "corintios-13",
+      "titulo": "Coríntios 13",
+      "arquivo": "Coríntios 13.txt",
+      "tomBase": "D",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "credo-apostolico",
+      "titulo": "Credo Apostólico",
+      "arquivo": "Credo Apostólico.txt",
+      "tomBase": "A",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "culto-a-trindade",
+      "titulo": "Culto à Trindade",
+      "arquivo": "Culto à Trindade.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "de-todas-as-tribos",
+      "titulo": "De Todas as Tribos",
+      "arquivo": "De Todas as Tribos.txt",
+      "tomBase": "D",
+      "artista": "Jorge Camargo"
+    },
+    {
+      "id": "declaracao",
+      "titulo": "Declaração",
+      "arquivo": "Declaração.txt",
+      "tomBase": "C",
+      "artista": "Hágios"
+    },
+    {
+      "id": "depois-do-sol",
+      "titulo": "Depois do Sol",
+      "arquivo": "Depois do Sol.txt",
+      "tomBase": "C",
+      "artista": "Hágios"
+    },
+    {
+      "id": "derrama-o-teu-poder",
+      "titulo": "Derrama o Teu Poder",
+      "arquivo": "Derrama o Teu Poder.txt",
+      "tomBase": "C",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "descansarei",
+      "titulo": "Descansarei",
+      "arquivo": "Descansarei.txt",
+      "tomBase": "B"
+    },
+    {
+      "id": "deus-conosco",
+      "titulo": "Deus Conosco",
+      "arquivo": "Deus Conosco.txt",
+      "tomBase": "E",
+      "artista": "Hágios"
+    },
+    {
+      "id": "deus-de-israel",
+      "titulo": "Deus de Israel",
+      "arquivo": "Deus de Israel.txt",
+      "tomBase": "E",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "deus-de-obras-completas",
+      "titulo": "Deus de obras completas",
+      "arquivo": "Deus de obras completas.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "deus-dos-antigos",
+      "titulo": "Deus dos Antigos",
+      "arquivo": "Deus dos Antigos.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "deus-seja-louvado",
+      "titulo": "Deus Seja Louvado",
+      "arquivo": "Deus Seja Louvado.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "digno-e-o-senhor",
+      "titulo": "Digno é o Senhor",
+      "arquivo": "Digno é o Senhor.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "doce-som",
+      "titulo": "Doce Som",
+      "arquivo": "Doce Som.txt",
+      "tomBase": "C",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "doxologia",
+      "titulo": "Doxologia",
+      "arquivo": "Doxologia.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "doxologia-ii",
+      "titulo": "Doxologia (II)",
+      "arquivo": "Doxologia (II).txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "doxologia-iii",
+      "titulo": "Doxologia (III)",
+      "arquivo": "Doxologia (III).txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "e-eu-renasci",
+      "titulo": "E Eu Renasci",
+      "arquivo": "E Eu Renasci.txt",
+      "tomBase": "A",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "e-se",
+      "titulo": "E Se",
+      "arquivo": "E Se.txt",
+      "tomBase": "E",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "ele-e-jesus",
+      "titulo": "Ele É Jesus",
+      "arquivo": "Ele É Jesus.txt",
+      "tomBase": "C",
+      "artista": "Hágios"
+    },
+    {
+      "id": "em-espirito-em-verdade",
+      "titulo": "Em Espírito, em verdade",
+      "arquivo": "Em Espírito, em verdade.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "em-teus-bracos",
+      "titulo": "Em Teus braços",
+      "arquivo": "Em Teus braços.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "encontrou",
+      "titulo": "Encontrou",
+      "arquivo": "Encontrou.txt",
+      "tomBase": "E",
+      "artista": "Hágios"
+    },
+    {
+      "id": "entre-nos-outra-vez",
+      "titulo": "Entre Nós Outra Vez",
+      "arquivo": "Entre Nós Outra Vez.txt",
+      "tomBase": "Am",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "entre-nos-outra-vez-cm",
+      "titulo": "Entre Nós Outra Vez (Cm)",
+      "arquivo": "Entre Nós Outra Vez (Cm).txt",
+      "tomBase": "Cm",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "era-eu",
+      "titulo": "Era Eu",
+      "arquivo": "Era Eu.txt"
+    },
+    {
+      "id": "escrito-pela-mao-de-deus",
+      "titulo": "Escrito Pela Mão de Deus",
+      "arquivo": "Escrito Pela Mão de Deus.txt",
+      "tomBase": "F",
+      "artista": "Hágios"
+    },
+    {
+      "id": "espirito-santo",
+      "titulo": "Espírito Santo",
+      "arquivo": "Espírito Santo.txt",
+      "tomBase": "Em"
+    },
+    {
+      "id": "essencia-de-deus",
+      "titulo": "Essência de Deus",
+      "arquivo": "Essência de Deus.txt",
+      "tomBase": "D",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "este-e-o-meu-respirar",
+      "titulo": "Este é o meu respirar",
+      "arquivo": "Este é o meu respirar.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "eu-quero-conhecer-jesus",
+      "titulo": "Eu quero conhecer Jesus",
+      "arquivo": "Eu quero conhecer Jesus.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "eu-quero-voltar-primeiro-amor",
+      "titulo": "Eu Quero Voltar (Primeiro Amor)",
+      "arquivo": "Eu Quero Voltar (Primeiro Amor).txt",
+      "tomBase": "D",
+      "artista": "Rebanhão"
+    },
+    {
+      "id": "eu-so-quero-adorar",
+      "titulo": "Eu Só Quero Adorar",
+      "arquivo": "Eu Só Quero Adorar.txt",
+      "tomBase": "Am"
+    },
+    {
+      "id": "eu-vou-seguir-com-fe",
+      "titulo": "Eu vou seguir com fé",
+      "arquivo": "Eu vou seguir com fé.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "exaltacao-ao-criador-e-salvador",
+      "titulo": "Exaltação ao Criador e Salvador",
+      "arquivo": "Exaltação ao Criador e Salvador.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "exaltacao-e-louvor",
+      "titulo": "Exaltação e Louvor",
+      "arquivo": "Exaltação e Louvor.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "exaltacao-universal",
+      "titulo": "Exaltação Universal",
+      "arquivo": "Exaltação Universal.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "farol",
+      "titulo": "Farol",
+      "arquivo": "Farol.txt",
+      "tomBase": "A",
+      "artista": "Jorge Camargo"
+    },
+    {
+      "id": "fim-de-tarde-no-portao",
+      "titulo": "Fim de Tarde no Portão",
+      "arquivo": "Fim de Tarde no Portão.txt",
+      "tomBase": "E",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "fonte-de-todo-bem",
+      "titulo": "Fonte de Todo Bem",
+      "arquivo": "Fonte de Todo Bem.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "gloria-a-deus",
+      "titulo": "Glória a Deus",
+      "arquivo": "Glória a Deus.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "gloria-a-trindade",
+      "titulo": "Glória à Trindade",
+      "arquivo": "Glória à Trindade.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "gloria-e-celebracao",
+      "titulo": "Glória e Celebração",
+      "arquivo": "Glória e Celebração.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "glorificacao-a-trindade",
+      "titulo": "Glorificação à Trindade",
+      "arquivo": "Glorificação à Trindade.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "grande-redencao",
+      "titulo": "Grande Redenção",
+      "arquivo": "Grande Redenção.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "gratidao",
+      "titulo": "Gratidão",
+      "arquivo": "Gratidão.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "gratidao-gratitude",
+      "titulo": "Gratidão (Gratitude)",
+      "arquivo": "Gratidão (Gratitude).txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "honra-poder-majestade",
+      "titulo": "Honra, Poder, Majestade",
+      "arquivo": "Honra, Poder, Majestade.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "honra-poder-majestade-segunda-musica",
+      "titulo": "Honra, Poder, Majestade (Segunda música)",
+      "arquivo": "Honra, Poder, Majestade (Segunda música).txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "hora-do-salvador",
+      "titulo": "Hora do Salvador",
+      "arquivo": "Hora do Salvador.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "iir-music-aclame-ao-senhor-digno-e-o-senhor",
+      "titulo": "iir-music@aclame-ao-senhor-digno-e-o-senhor",
+      "arquivo": "iir-music@aclame-ao-senhor-digno-e-o-senhor.txt"
+    },
+    {
+      "id": "imagine",
+      "titulo": "Imagine",
+      "arquivo": "Imagine.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "jesus-vira",
+      "titulo": "Jesus Virá",
+      "arquivo": "Jesus Virá.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "joao-viu",
+      "titulo": "João Viu",
+      "arquivo": "João Viu.txt",
+      "tomBase": "F"
+    },
+    {
+      "id": "ladrao-de-sepulturas",
+      "titulo": "Ladrão de Sepulturas",
+      "arquivo": "Ladrão de Sepulturas.txt",
+      "tomBase": "Bb",
+      "artista": "Hágios"
+    },
+    {
+      "id": "libertacao",
+      "titulo": "Libertação",
+      "arquivo": "Libertação.txt",
+      "tomBase": "D",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "louvor-ao-deus-da-graca",
+      "titulo": "Louvor ao Deus da Graça",
+      "arquivo": "Louvor ao Deus da Graça.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "louvor-ao-deus-de-abraao",
+      "titulo": "Louvor ao Deus de Abraão",
+      "arquivo": "Louvor ao Deus de Abraão.txt",
+      "tomBase": "Em"
+    },
+    {
+      "id": "louvor-ao-deus-grandioso",
+      "titulo": "Louvor ao Deus Grandioso",
+      "arquivo": "Louvor ao Deus Grandioso.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "louvor-ao-deus-soberano",
+      "titulo": "Louvor ao Deus Soberano",
+      "arquivo": "Louvor ao Deus Soberano.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "louvor-e-exaltacao",
+      "titulo": "Louvor e Exaltação",
+      "arquivo": "Louvor e Exaltação.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "louvor-e-gloria",
+      "titulo": "Louvor e Glória",
+      "arquivo": "Louvor e Glória.txt",
+      "tomBase": "B"
+    },
+    {
+      "id": "louvor-pela-graca-divina",
+      "titulo": "Louvor Pela Graça Divina",
+      "arquivo": "Louvor Pela Graça Divina.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "louvores-ao-senhor",
+      "titulo": "Louvores ao Senhor",
+      "arquivo": "Louvores ao Senhor.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "louvores-sem-fim",
+      "titulo": "Louvores Sem Fim",
+      "arquivo": "Louvores Sem Fim.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "mais-que-um-sonho",
+      "titulo": "Mais Que Um Sonho",
+      "arquivo": "Mais Que Um Sonho.txt",
+      "tomBase": "C",
+      "artista": "Hágios"
+    },
+    {
+      "id": "manha",
+      "titulo": "Manhã",
+      "arquivo": "Manhã.txt",
+      "tomBase": "G",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "maravilhas-divinas",
+      "titulo": "Maravilhas Divinas",
+      "arquivo": "Maravilhas Divinas.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "maravilhosa-graca",
+      "titulo": "Maravilhosa Graça",
+      "arquivo": "Maravilhosa Graça.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "me-ama",
+      "titulo": "Me ama",
+      "arquivo": "Me ama.txt"
+    },
+    {
+      "id": "me-glorio-na-cruz",
+      "titulo": "Me Glorio na Cruz",
+      "arquivo": "Me Glorio na Cruz.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "medley-solta-o-cabo-da-nau",
+      "titulo": "Medley Solta o Cabo da Nau",
+      "arquivo": "Medley Solta o Cabo da Nau.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "meu-tema-e-cristo",
+      "titulo": "Meu Tema é Cristo",
+      "arquivo": "Meu Tema é Cristo.txt",
+      "tomBase": "E",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "meu-tributo",
+      "titulo": "Meu Tributo",
+      "arquivo": "Meu Tributo.txt",
+      "tomBase": "Eb"
+    },
+    {
+      "id": "mil-motivos",
+      "titulo": "Mil motivos",
+      "arquivo": "Mil motivos.txt",
+      "tomBase": "Eb"
+    },
+    {
+      "id": "moldura",
+      "titulo": "Moldura",
+      "arquivo": "Moldura.txt",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "muralhas",
+      "titulo": "Muralhas",
+      "arquivo": "Muralhas.txt",
+      "tomBase": "E",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "na-oracao",
+      "titulo": "Na oração",
+      "arquivo": "Na oração.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "nada-alem-do-sangue",
+      "titulo": "Nada além do sangue",
+      "arquivo": "Nada além do sangue.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "nao-ha-deus-maior",
+      "titulo": "Não há Deus maior",
+      "arquivo": "Não há Deus maior.txt",
+      "tomBase": "F"
+    },
+    {
+      "id": "nao-temas",
+      "titulo": "Não Temas",
+      "arquivo": "Não Temas.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "nao-vou-calar-meus-labios",
+      "titulo": "Não Vou Calar Meus Lábios",
+      "arquivo": "Não Vou Calar Meus Lábios.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "noites-sem-estrelas",
+      "titulo": "Noites Sem Estrelas",
+      "arquivo": "Noites Sem Estrelas.txt",
+      "tomBase": "G",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "nosso-encontro",
+      "titulo": "Nosso Encontro",
+      "arquivo": "Nosso Encontro.txt",
+      "tomBase": "Gm",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "o-amigo",
+      "titulo": "O amigo",
+      "arquivo": "O amigo.txt",
+      "tomBase": "G",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "o-deus-de-amor",
+      "titulo": "O Deus de Amor",
+      "arquivo": "O Deus de Amor.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "o-deus-fiel-as-suas-promessas",
+      "titulo": "O Deus Fiel às Suas Promessas",
+      "arquivo": "O Deus Fiel às Suas Promessas.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "o-escudo",
+      "titulo": "O Escudo",
+      "arquivo": "O Escudo.txt"
+    },
+    {
+      "id": "o-filho-prodigo",
+      "titulo": "O Filho Pródigo",
+      "arquivo": "O Filho Pródigo.txt",
+      "tomBase": "F",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "o-grande-amor-de-deus",
+      "titulo": "O Grande Amor de Deus",
+      "arquivo": "O Grande Amor de Deus.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "o-lamento-de-israel",
+      "titulo": "O Lamento de Israel",
+      "arquivo": "O Lamento de Israel.txt",
+      "tomBase": "Fm",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "o-rei-e-o-ladrao",
+      "titulo": "O Rei e o Ladrão",
+      "arquivo": "O Rei e o Ladrão.txt",
+      "tomBase": "F",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "o-santo-nome",
+      "titulo": "O Santo Nome",
+      "arquivo": "O Santo Nome.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "o-santo-nome-segunda-musica",
+      "titulo": "O Santo Nome (Segunda música)",
+      "arquivo": "O Santo Nome (Segunda música).txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "o-senhor-do-tempo",
+      "titulo": "O Senhor do Tempo",
+      "arquivo": "O Senhor do Tempo.txt",
+      "tomBase": "D",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "o-sonho",
+      "titulo": "O Sonho",
+      "arquivo": "O Sonho.txt",
+      "tomBase": "G",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "ofertas",
+      "titulo": "Ofertas",
+      "arquivo": "Ofertas.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "ofertas-segunda-musica",
+      "titulo": "Ofertas (Segunda música)",
+      "arquivo": "Ofertas (Segunda música).txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "ofertorio",
+      "titulo": "Ofertório",
+      "arquivo": "Ofertório.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "olhos-no-espelho",
+      "titulo": "Olhos no Espelho",
+      "arquivo": "Olhos no Espelho.txt",
+      "tomBase": "C",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "onde-eu-estiver",
+      "titulo": "Onde Eu Estiver",
+      "arquivo": "Onde Eu Estiver.txt",
+      "tomBase": "F",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "os-que-confiam",
+      "titulo": "Os que confiam",
+      "arquivo": "Os que confiam.txt",
+      "tomBase": "Bm"
+    },
+    {
+      "id": "os-que-confiam-versao-com-frases",
+      "titulo": "Os que confiam - Versão com Frases",
+      "arquivo": "Os que confiam - Versão com Frases.txt",
+      "tomBase": "Bm",
+      "artista": "Fernandinho"
+    },
+    {
+      "id": "os-que-confiam-no-senhor-a-terra",
+      "titulo": "Os que confiam no Senhor - A terra",
+      "arquivo": "Os que confiam no Senhor - A terra.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "pai-nosso",
+      "titulo": "Pai Nosso",
+      "arquivo": "Pai Nosso.txt",
+      "tomBase": "G",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "paixoes",
+      "titulo": "Paixões",
+      "arquivo": "Paixões.txt",
+      "tomBase": "G",
+      "artista": "Hágios"
+    },
+    {
+      "id": "para-onde-vao-as-aves",
+      "titulo": "Para Onde Vão As Aves",
+      "arquivo": "Para Onde Vão As Aves.txt",
+      "tomBase": "E",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "paz-o-lamento-de-israel",
+      "titulo": "Paz (O Lamento de Israel)",
+      "arquivo": "Paz (O Lamento de Israel).txt",
+      "tomBase": "G",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "poder-pra-salvar",
+      "titulo": "Poder pra Salvar",
+      "arquivo": "Poder pra Salvar.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "poderoso-deus",
+      "titulo": "Poderoso Deus",
+      "arquivo": "Poderoso Deus.txt"
+    },
+    {
+      "id": "por-isso-reina",
+      "titulo": "Por Isso Reina",
+      "arquivo": "Por Isso Reina.txt",
+      "artista": "Jorge Camargo"
+    },
+    {
+      "id": "portas-abertas",
+      "titulo": "Portas Abertas",
+      "arquivo": "Portas Abertas.txt"
+    },
+    {
+      "id": "portoes-celestiais",
+      "titulo": "Portões Celestiais",
+      "arquivo": "Portões Celestiais.txt",
+      "tomBase": "B"
+    },
+    {
+      "id": "pra-cima-brasil",
+      "titulo": "Pra Cima, Brasil!",
+      "arquivo": "Pra Cima, Brasil!.txt",
+      "tomBase": "D",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "preciso-de-ti",
+      "titulo": "Preciso de Ti",
+      "arquivo": "Preciso de Ti.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "providencia-de-deus-na-criacao",
+      "titulo": "Providência de Deus (na Criação)",
+      "arquivo": "Providência de Deus (na Criação).txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "providencia-de-deus-na-redencao",
+      "titulo": "Providência de Deus (na Redenção)",
+      "arquivo": "Providência de Deus (na Redenção).txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "que-amor-e-esse",
+      "titulo": "Que Amor É Esse",
+      "arquivo": "Que Amor É Esse.txt",
+      "tomBase": "D",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "quebrantado",
+      "titulo": "Quebrantado",
+      "arquivo": "Quebrantado.txt"
+    },
+    {
+      "id": "quem-sou-eu",
+      "titulo": "Quem Sou Eu",
+      "arquivo": "Quem Sou Eu.txt",
+      "tomBase": "C",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "quem-tu-es",
+      "titulo": "Quem Tu És",
+      "arquivo": "Quem Tu És.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "razao-da-minha-fe",
+      "titulo": "Razão da Minha Fé",
+      "arquivo": "Razão da Minha Fé.txt",
+      "tomBase": "D",
+      "artista": "Hágios"
+    },
+    {
+      "id": "rei-dos-reis",
+      "titulo": "Rei dos Reis",
+      "arquivo": "Rei dos Reis.txt",
+      "tomBase": "G",
+      "artista": "Hágios"
+    },
+    {
+      "id": "rei-sublime",
+      "titulo": "Rei Sublime",
+      "arquivo": "Rei Sublime.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "renovo",
+      "titulo": "Renovo",
+      "arquivo": "Renovo.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "reverencia",
+      "titulo": "Reverência",
+      "arquivo": "Reverência.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "rio-de-deus",
+      "titulo": "Rio de Deus",
+      "arquivo": "Rio de Deus.txt",
+      "tomBase": "Em",
+      "artista": "Hágios"
+    },
+    {
+      "id": "rude-cruz",
+      "titulo": "Rude Cruz",
+      "arquivo": "Rude Cruz.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "sangue-precioso",
+      "titulo": "Sangue Precioso",
+      "arquivo": "Sangue Precioso.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "se-eu-nao-te-ouvir",
+      "titulo": "Se eu não Te ouvir",
+      "arquivo": "Se eu não Te ouvir.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "sempre-vencendo",
+      "titulo": "Sempre Vencendo",
+      "arquivo": "Sempre Vencendo.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "situacoes",
+      "titulo": "Situações",
+      "arquivo": "Situações.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "sobre-as-aguas",
+      "titulo": "Sobre as Águas",
+      "arquivo": "Sobre as Águas.txt",
+      "tomBase": "E",
+      "artista": "Trazendo a Arca"
+    },
+    {
+      "id": "solta-o-cabo-da-nau-celebrai",
+      "titulo": "Solta o Cabo da Nau Celebrai",
+      "arquivo": "Solta o Cabo da Nau Celebrai.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "somente-ponho-a-minha-fe",
+      "titulo": "Somente ponho a minha fé",
+      "arquivo": "Somente ponho a minha fé.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "sou-um-milagre",
+      "titulo": "Sou um milagre",
+      "arquivo": "Sou um milagre.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "tabernaculo",
+      "titulo": "Tabernáculo",
+      "arquivo": "Tabernáculo.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "tarde-te-amei",
+      "titulo": "Tarde Te Amei",
+      "arquivo": "Tarde Te Amei.txt",
+      "tomBase": "G",
+      "artista": "Stênio Marcius"
+    },
+    {
+      "id": "te-amo-jesus",
+      "titulo": "Te amo Jesus",
+      "arquivo": "Te amo Jesus.txt",
+      "tomBase": "G",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "tente-lembrar",
+      "titulo": "Tente Lembrar",
+      "arquivo": "Tente Lembrar.txt",
+      "tomBase": "C",
+      "artista": "Sérgio Lopes"
+    },
+    {
+      "id": "toca-em-mim-de-novo",
+      "titulo": "Toca em mim de novo",
+      "arquivo": "Toca em mim de novo.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "todavia-eu-me-alegrarei",
+      "titulo": "Todavia eu me alegrarei",
+      "arquivo": "Todavia eu me alegrarei.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "todos-os-dias",
+      "titulo": "Todos os Dias",
+      "arquivo": "Todos os Dias.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "trindade-adorada",
+      "titulo": "Trindade Adorada",
+      "arquivo": "Trindade Adorada.txt",
+      "tomBase": "G"
+    },
+    {
+      "id": "trindade-adorada-segunda-musica",
+      "titulo": "Trindade Adorada (Segunda música)",
+      "arquivo": "Trindade Adorada (Segunda música).txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "trindade-santissima",
+      "titulo": "Trindade Santíssima",
+      "arquivo": "Trindade Santíssima.txt",
+      "tomBase": "D"
+    },
+    {
+      "id": "tu-es-fiel",
+      "titulo": "Tu És Fiel",
+      "arquivo": "Tu És Fiel.txt",
+      "tomBase": "Eb",
+      "artista": "Harpa Corrigida"
+    },
+    {
+      "id": "tu-es-fiel-senhor",
+      "titulo": "Tu És Fiel, Senhor",
+      "arquivo": "Tu És Fiel, Senhor.txt",
+      "tomBase": "G",
+      "artista": "João Alexandre"
+    },
+    {
+      "id": "tu-es-santo",
+      "titulo": "Tu és Santo",
+      "arquivo": "Tu és Santo.txt",
+      "tomBase": "G",
+      "artista": "Ronaldo Bezerra"
+    },
+    {
+      "id": "tu-es-santo-nao-me-canso",
+      "titulo": "Tu és Santo (Não me canso)",
+      "arquivo": "Tu és Santo (Não me canso).txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "tudo-e-perda",
+      "titulo": "Tudo É Perda",
+      "arquivo": "Tudo É Perda.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "tudo-passa",
+      "titulo": "Tudo Passa",
+      "arquivo": "Tudo Passa.txt",
+      "tomBase": "E",
+      "artista": "Jorge Camargo"
+    },
+    {
+      "id": "um-hino-ao-senhor",
+      "titulo": "Um Hino ao Senhor",
+      "arquivo": "Um Hino ao Senhor.txt",
+      "tomBase": "C"
+    },
+    {
+      "id": "um-novo-dia-bruna-karla",
+      "titulo": "Um novo dia - Bruna Karla",
+      "arquivo": "Um novo dia - Bruna Karla.txt",
+      "tomBase": "A"
+    },
+    {
+      "id": "um-novo-dia-get-worship",
+      "titulo": "Um novo dia - Get Worship",
+      "arquivo": "Um novo dia - Get Worship.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "vem-senhor-falar-por-nos",
+      "titulo": "Vem Senhor Falar Por Nós",
+      "arquivo": "Vem Senhor Falar Por Nós.txt",
+      "tomBase": "A",
+      "artista": "Hágios"
+    },
+    {
+      "id": "vida-nova",
+      "titulo": "Vida Nova",
+      "arquivo": "Vida Nova.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "vitorioso-es",
+      "titulo": "Vitorioso És",
+      "arquivo": "Vitorioso És.txt",
+      "tomBase": "E"
+    },
+    {
+      "id": "vou-pescar",
+      "titulo": "Vou Pescar",
+      "arquivo": "Vou Pescar.txt",
+      "tomBase": "E",
+      "artista": "João Alexandre"
+    }
+  ]
+}
