@@ -33,7 +33,50 @@
       "description": "Celebração congregacional de domingo.",
       "heroImage": "/images/culto-domingo.jpg",
       "eventDate": "",
-      "songs": [],
+      "songs": [
+        {
+          "artistPath": "toque-no-altar",
+          "songPath": "te-louvarei-perto-quero-estar",
+          "name": "Te Louvarei (Perto Quero Estar)",
+          "artist": "Ministério Apascentar de Louvor (Toque No Altar)",
+          "defaultTone": "C"
+        },
+        {
+          "artistPath": "adhemar-de-campos",
+          "songPath": "o-nosso-general-e-cristo",
+          "name": "O Nosso General É Cristo",
+          "artist": "Adhemar de Campos",
+          "defaultTone": "Cm"
+        },
+        {
+          "artistPath": "david-quinlan",
+          "songPath": "poderoso-deus",
+          "name": "Poderoso Deus",
+          "artist": "David Quinlan",
+          "defaultTone": "D"
+        },
+        {
+          "artistPath": "voz-da-verdade",
+          "songPath": "o-escudo",
+          "name": "O Escudo",
+          "artist": "Voz da Verdade",
+          "defaultTone": "D"
+        },
+        {
+          "artistPath": "diante-do-trono",
+          "songPath": "a-ele-gloria",
+          "name": "A Ele a Glória",
+          "artist": "Diante do Trono",
+          "defaultTone": "Em"
+        },
+        {
+          "artistPath": "gabriela-rocha",
+          "songPath": "bondade-de-deus",
+          "name": "Bondade de Deus",
+          "artist": "Gabriela Rocha",
+          "defaultTone": "F"
+        }
+      ],
       "isCore": true,
       "createdAt": "2026-01-01T00:02:00.000Z"
     }
