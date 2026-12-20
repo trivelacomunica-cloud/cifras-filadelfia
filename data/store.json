@@ -1,0 +1,48 @@
+{
+  "admin": null,
+  "events": [
+    {
+      "id": "culto-especial",
+      "name": "Culto especial",
+      "slug": "culto-especial",
+      "type": "especial",
+      "description": "Vigílias, conferências, Culto da Virada e celebrações especiais.",
+      "heroImage": "/images/culto-especial.jpg",
+      "eventDate": "",
+      "songs": [],
+      "isCore": true,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "culto-da-semana",
+      "name": "Culto da semana",
+      "slug": "culto-da-semana",
+      "type": "semana",
+      "description": "Encontro semanal de louvor, oração e Palavra.",
+      "heroImage": "/images/culto-semana.jpg",
+      "eventDate": "",
+      "songs": [],
+      "isCore": true,
+      "createdAt": "2026-01-01T00:01:00.000Z"
+    },
+    {
+      "id": "culto-de-domingo",
+      "name": "Culto de domingo",
+      "slug": "culto-de-domingo",
+      "type": "domingo",
+      "description": "Celebração congregacional de domingo.",
+      "heroImage": "/images/culto-domingo.jpg",
+      "eventDate": "",
+      "songs": [],
+      "isCore": true,
+      "createdAt": "2026-01-01T00:02:00.000Z"
+    }
+  ],
+  "customArtists": [],
+  "artistRenames": {},
+  "artistMerges": {},
+  "customSongs": {},
+  "suggestions": [],
+  "views": {},
+  "recentAdded": []
+}
