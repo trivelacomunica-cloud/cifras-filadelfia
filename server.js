@@ -317,13 +317,19 @@ function getAdminSession(req) {
   return session;
 }
 
-function createAdminSession(res, email) {
+function isHttpsRequest(req) {
+  const proto = String(req.headers['x-forwarded-proto'] || '').split(',')[0].trim().toLowerCase();
+  return Boolean(req.secure || proto === 'https');
+}
+
+function createAdminSession(req, res, email) {
   const token = crypto.randomBytes(32).toString('hex');
   const maxAgeMs = 1000 * 60 * 60 * 24 * 7;
   adminSessions.set(token, { email, expiresAt: Date.now() + maxAgeMs });
+  const secureAttrs = isHttpsRequest(req) ? '; Secure; SameSite=None; Partitioned' : '; SameSite=Lax';
   res.setHeader(
     'Set-Cookie',
-    `${SESSION_COOKIE}=${encodeURIComponent(token)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${Math.floor(
+    `${SESSION_COOKIE}=${encodeURIComponent(token)}; Path=/; HttpOnly${secureAttrs}; Max-Age=${Math.floor(
       maxAgeMs / 1000
     )}`
   );
@@ -333,13 +339,32 @@ function clearAdminSession(req, res) {
   const cookies = parseCookies(req.headers.cookie);
   const token = cookies[SESSION_COOKIE];
   if (token) adminSessions.delete(token);
+  const secureAttrs = isHttpsRequest(req) ? '; Secure; SameSite=None; Partitioned' : '; SameSite=Lax';
   res.setHeader(
     'Set-Cookie',
-    `${SESSION_COOKIE}=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0`
+    `${SESSION_COOKIE}=; Path=/; HttpOnly${secureAttrs}; Max-Age=0`
   );
 }
 
+function isTrustedOrigin(req) {
+  const origin = req.headers.origin;
+  if (!origin) return true;
+  try {
+    const originHost = new URL(origin).host.toLowerCase();
+    const expectedHost = String(req.headers['x-forwarded-host'] || req.headers.host || '')
+      .split(',')[0]
+      .trim()
+      .toLowerCase();
+    return Boolean(expectedHost && originHost === expectedHost);
+  } catch {
+    return false;
+  }
+}
+
 function requireAdmin(req, res, next) {
+  if (['POST', 'PUT', 'PATCH', 'DELETE'].includes(req.method) && !isTrustedOrigin(req)) {
+    return res.status(403).json({ error: 'Origem da requisição não permitida.' });
+  }
   const session = getAdminSession(req);
   if (!session) {
     return res.status(401).json({ error: 'Acesso restrito. Faça login como administrador.' });
@@ -1335,26 +1360,10 @@ app.get('/api/admin/status', (req, res) => {
   });
 });
 
-app.post('/api/admin/setup', (req, res) => {
-  if (isAdminConfigured()) {
-    return res.status(400).json({ error: 'Administrador já configurado.' });
-  }
-  const email = String(req.body?.email || '').trim().toLowerCase();
-  const password = String(req.body?.password || '');
-  if (!email || !email.includes('@')) {
-    return res.status(400).json({ error: 'Informe um e-mail válido.' });
-  }
-  if (password.length < 8) {
-    return res.status(400).json({ error: 'A senha precisa ter pelo menos 8 caracteres.' });
-  }
-  const { salt, hash } = hashPassword(password);
-  store.admin = { email, salt, hash, updatedAt: new Date().toISOString() };
-  saveStoreImmediate();
-  createAdminSession(res, email);
-  return res.json({ ok: true, email });
-});
-
 app.post('/api/admin/login', (req, res) => {
+  if (!isTrustedOrigin(req)) {
+    return res.status(403).json({ error: 'Origem da requisição não permitida.' });
+  }
   const ip = req.ip || 'local';
   const entry = loginAttempts.get(ip) || { count: 0, resetAt: Date.now() + 60000 };
   if (entry.resetAt < Date.now()) {
@@ -1371,7 +1380,9 @@ app.post('/api/admin/login', (req, res) => {
   const password = String(req.body?.password || '');
 
   if (!isAdminConfigured()) {
-    return res.status(400).json({ error: 'Configure o administrador no primeiro acesso.' });
+    return res.status(503).json({
+      error: 'Acesso administrativo indisponível. Configure ADMIN_EMAIL e ADMIN_PASSWORD no servidor.',
+    });
   }
 
   let valid = false;
@@ -1398,7 +1409,7 @@ app.post('/api/admin/login', (req, res) => {
   }
 
   loginAttempts.delete(ip);
-  createAdminSession(res, adminEmail);
+  createAdminSession(req, res, adminEmail);
   return res.json({ ok: true, email: adminEmail });
 });
 

@@ -2695,48 +2695,64 @@ async function renderAdminPage() {
   state.admin = await stRes.json();
 
   if (!state.admin.authenticated) {
-    const isSetup = !state.admin.configured;
-    const emailIn = el('input', { className: 'input', type: 'email', placeholder: 'admin@igreja.com' });
-    const passIn = el('input', { className: 'input', type: 'password', placeholder: isSetup ? 'Crie uma senha (mín. 8 caracteres)' : 'Senha' });
-    const errBox = el('p', { className: 'section-sub', style: { color: 'var(--danger)' } });
+    const emailIn = el('input', { className: 'input', type: 'email', placeholder: 'admin@igreja.com', autocomplete: 'username' });
+    const passIn = el('input', { className: 'input', type: 'password', placeholder: 'Senha', autocomplete: 'current-password' });
+    const errBox = el('p', { className: 'section-sub', style: { color: 'var(--danger)', marginTop: '10px' } });
 
-    shell.appendChild(
-      el('div', { className: 'form-card', style: { maxWidth: '420px', margin: '28px auto 0' } }, [
-        el('span', { className: 'font-mono-label', style: { color: 'var(--accent)' }, textContent: isSetup ? 'Primeiro acesso' : 'Área restrita' }),
-        el('h1', { className: 'section-title', style: { margin: '6px 0 6px' }, textContent: isSetup ? 'Configurar Admin' : 'Login Admin' }),
+    const submitLogin = async () => {
+      errBox.textContent = '';
+      const res = await fetch('/api/admin/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: emailIn.value.trim(), password: passIn.value }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        errBox.textContent = data.error || 'Falha no login.';
+        return;
+      }
+      showToast('Login realizado!');
+      renderAdminPage();
+    };
+
+    const form = el(
+      'form',
+      {
+        className: 'form-card',
+        style: { maxWidth: '420px', margin: '28px auto 0' },
+        onsubmit: (e) => {
+          e.preventDefault();
+          submitLogin();
+        },
+      },
+      [
+        el('span', { className: 'font-mono-label', style: { color: 'var(--accent)' }, textContent: 'Área restrita' }),
+        el('h1', { className: 'section-title', style: { margin: '6px 0 6px' }, textContent: 'Login Admin' }),
         el('p', {
           className: 'section-sub',
           style: { marginBottom: '16px' },
-          textContent: isSetup
-            ? 'Defina o e-mail e a senha do administrador (armazenados com hash scrypt no servidor).'
-            : 'Entre com suas credenciais para gerenciar cifras, sugestões, eventos e músicos.',
+          textContent: 'Entre com suas credenciais para gerenciar cifras, sugestões, eventos e músicos.',
         }),
         el('div', { className: 'field' }, [el('label', { textContent: 'E-mail' }), emailIn]),
         el('div', { className: 'field' }, [el('label', { textContent: 'Senha' }), passIn]),
         el('button', {
-          type: 'button',
+          type: 'submit',
           className: 'btn-primary',
           style: { width: '100%' },
-          textContent: isSetup ? 'Criar acesso admin' : 'Entrar',
-          onclick: async () => {
-            errBox.textContent = '';
-            const res = await fetch(isSetup ? '/api/admin/setup' : '/api/admin/login', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ email: emailIn.value.trim(), password: passIn.value }),
-            });
-            const data = await res.json();
-            if (!res.ok) {
-              errBox.textContent = data.error || 'Falha no login.';
-              return;
-            }
-            showToast('Login realizado!');
-            renderAdminPage();
-          },
+          textContent: 'Entrar',
         }),
+        !state.admin.configured
+          ? el('p', {
+              className: 'section-sub',
+              style: { marginTop: '12px' },
+              textContent: 'O acesso administrativo é habilitado pelas credenciais configuradas no servidor (ADMIN_EMAIL e ADMIN_PASSWORD).',
+            })
+          : null,
         errBox,
-      ])
+      ].filter(Boolean)
     );
+
+    shell.appendChild(form);
     rootEl.appendChild(shell);
     return;
   }
