@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Somente Olhar a Ti",
+    "path": "somente-olhar-a-ti",
+    "default-tone": "Am",
+    "categories": []
+  },
+  {
+    "name": "Viverei, Viverás",
+    "path": "viverei-viveras",
+    "default-tone": "F",
+    "categories": []
+  }
+]

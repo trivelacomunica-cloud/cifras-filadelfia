@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Acordo",
+    "path": "acordo",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Alguém Como Eu",
+    "path": "alguem-como-eu",
+    "default-tone": "A",
+    "categories": []
+  },
+  {
+    "name": "Canções da Meia-Noite",
+    "path": "cancoes-meia-noite",
+    "default-tone": "A",
+    "categories": []
+  },
+  {
+    "name": "Coríntios 13",
+    "path": "corintios-13",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "E Se",
+    "path": "e-se",
+    "default-tone": "E",
+    "categories": []
+  },
+  {
+    "name": "Fim de Tarde no Portão",
+    "path": "fim-de-tarde-no-portao",
+    "default-tone": "E",
+    "categories": []
+  },
+  {
+    "name": "Meu Tema É Cristo",
+    "path": "meu-tema-e-cristo",
+    "default-tone": "E",
+    "categories": []
+  },
+  {
+    "name": "Moldura",
+    "path": "moldura",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Muralhas",
+    "path": "muralhas",
+    "default-tone": "E",
+    "categories": []
+  },
+  {
+    "name": "O Senhor do Tempo",
+    "path": "o-senhor-do-tempo",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "O Sonho",
+    "path": "o-sonho",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "Tarde Te Amei",
+    "path": "tarde-te-amei",
+    "default-tone": "G",
+    "categories": []
+  }
+]

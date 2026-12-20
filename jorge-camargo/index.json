@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Ajuntamento",
+    "path": "ajuntamento",
+    "default-tone": "C",
+    "categories": []
+  },
+  {
+    "name": "Amolece o Meu Coração",
+    "path": "amolece-o-meu-coracao",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "De Todas as Tribos",
+    "path": "de-todas-as-tribos",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Farol",
+    "path": "farol",
+    "default-tone": "A",
+    "categories": []
+  },
+  {
+    "name": "Por Isso Reina",
+    "path": "por-isso-reina",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Tudo Passa",
+    "path": "tudo-passa",
+    "default-tone": "E",
+    "categories": []
+  }
+]

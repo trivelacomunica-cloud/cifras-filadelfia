@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Alfa e Ômega",
+    "path": "alfa-e-omega",
+    "default-tone": "Bm",
+    "categories": []
+  },
+  {
+    "name": "Bendize Ó Minh'alma",
+    "path": "bendize-o-minhalma",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Canção da Alvorada",
+    "path": "cancao-da-alvorada",
+    "default-tone": "E",
+    "categories": []
+  },
+  {
+    "name": "Consagração",
+    "path": "consagracao",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "Credo Apostólico",
+    "path": "credo-apostolico",
+    "default-tone": "A",
+    "categories": []
+  },
+  {
+    "name": "Doce Som",
+    "path": "doce-som",
+    "default-tone": "C",
+    "categories": []
+  },
+  {
+    "name": "Essência de Deus",
+    "path": "essencia-de-deus",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Manhã",
+    "path": "manha",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "Olhos no Espelho",
+    "path": "olhos-no-espelho",
+    "default-tone": "C",
+    "categories": []
+  },
+  {
+    "name": "Onde Eu Estiver",
+    "path": "onde-eu-estiver",
+    "default-tone": "F",
+    "categories": []
+  },
+  {
+    "name": "Pai Nosso",
+    "path": "pai-nosso",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "Pra Cima Brasil",
+    "path": "pra-cima-brasil",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Quem Sou Eu",
+    "path": "quem-sou-eu",
+    "default-tone": "C",
+    "categories": []
+  },
+  {
+    "name": "Teus Altares",
+    "path": "teus-altares",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Tu És Fiel Senhor",
+    "path": "tu-es-fiel-senhor",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "Você Pode Ter",
+    "path": "voce-pode-ter",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Vou Pescar",
+    "path": "vou-pescar",
+    "default-tone": "E",
+    "categories": []
+  }
+]

@@ -414,5 +414,41 @@
   {
     "name": "Canção & Louvor",
     "path": "cancao-louvor"
+  },
+  {
+    "name": "Hagios",
+    "path": "hagios"
+  },
+  {
+    "name": "Igreja Batista Nova Jerusalém",
+    "path": "igreja-batista-nova-jerusalem"
+  },
+  {
+    "name": "João Alexandre",
+    "path": "joao-alexandre"
+  },
+  {
+    "name": "Jorge Camargo",
+    "path": "jorge-camargo"
+  },
+  {
+    "name": "Josafá Souza",
+    "path": "josafa-souza"
+  },
+  {
+    "name": "Rebanhão",
+    "path": "rebanhao"
+  },
+  {
+    "name": "Ronaldo Bezerra",
+    "path": "ronaldo-bezerra"
+  },
+  {
+    "name": "Sérgio Lopes",
+    "path": "sergio-lopes"
+  },
+  {
+    "name": "Stênio Marcius",
+    "path": "stenio-marcius"
   }
 ]

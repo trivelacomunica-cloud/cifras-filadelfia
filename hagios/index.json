@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Bendize",
+    "path": "bendize",
+    "default-tone": "E",
+    "categories": []
+  },
+  {
+    "name": "Carvalhos de Justiça",
+    "path": "carvalhos-de-justica",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "Declaração",
+    "path": "declaracao",
+    "default-tone": "C",
+    "categories": []
+  },
+  {
+    "name": "Depois do Sol",
+    "path": "depois-do-sol",
+    "default-tone": "C",
+    "categories": []
+  },
+  {
+    "name": "Deus Conosco",
+    "path": "deus-conosco",
+    "default-tone": "E",
+    "categories": []
+  },
+  {
+    "name": "Ele é Jesus",
+    "path": "ele-e-jesus",
+    "default-tone": "C",
+    "categories": []
+  },
+  {
+    "name": "Encontrou",
+    "path": "encontrou",
+    "default-tone": "E",
+    "categories": []
+  },
+  {
+    "name": "Escrito Pela Mão de Deus",
+    "path": "escrito-pela-mao-de-deus",
+    "default-tone": "F",
+    "categories": []
+  },
+  {
+    "name": "Ladrão de Sepulturas",
+    "path": "ladrao-de-sepulturas",
+    "default-tone": "Bb",
+    "categories": []
+  },
+  {
+    "name": "Mais Que um Sonho",
+    "path": "mais-que-um-sonho",
+    "default-tone": "C",
+    "categories": []
+  },
+  {
+    "name": "Paixões",
+    "path": "paixoes",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "Razão da Minha Fé",
+    "path": "razao-da-minha-fe",
+    "default-tone": "D",
+    "categories": []
+  },
+  {
+    "name": "Rei dos Reis",
+    "path": "rei-dos-reis",
+    "default-tone": "G",
+    "categories": []
+  },
+  {
+    "name": "Rio de Deus",
+    "path": "rio-de-deus",
+    "default-tone": "Em",
+    "categories": []
+  },
+  {
+    "name": "Vem Senhor Falar Por Nós",
+    "path": "vem-senhor-falar-por-nos",
+    "default-tone": "A",
+    "categories": []
+  }
+]

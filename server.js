@@ -139,16 +139,49 @@ function stripTags(html) {
     .replace(/\s+/g, ' ');
 }
 
+const CHORD_TOKEN_RE = /^[A-G][#b]?(?:maj|min|dim|aug|sus|add|M|m)?(?:[0-9]+(?:[+#b°ºM\-/][0-9+#b°º\-]*)*(?:\([0-9+#b°º\-mM/a-z]+\))?|\([0-9+#b°º\-mM/a-z]+\))?(?:[+#°º])?(?:\/(?:[A-G][#b]?|[0-9]+[+#b\-]?))?$/;
+
+function stripZeroWidth(text) {
+  return String(text || '').replace(/[\u200B-\u200D\uFEFF]/g, '');
+}
+
+function splitTokenAffixes(tok) {
+  let core = String(tok || '');
+  let leading = '';
+  let trailing = '';
+  while (core && /^[([{,;:]/.test(core)) {
+    const ch = core[0];
+    if (ch === '(' && core.includes(')')) break;
+    leading += ch;
+    core = core.slice(1);
+  }
+  while (core && /[)\]},;:.]$/.test(core)) {
+    const ch = core[core.length - 1];
+    if (ch === ')' && core.includes('(')) break;
+    trailing = ch + trailing;
+    core = core.slice(0, -1);
+  }
+  return { leading, core, trailing };
+}
+
+function isChordToken(tok) {
+  const { core } = splitTokenAffixes(tok);
+  if (!core) return false;
+  return CHORD_TOKEN_RE.test(core);
+}
+
 function isChordLine(line) {
-  const tokens = line.trim().split(/\s+/).filter(Boolean);
+  const trimmed = stripZeroWidth(line).trim();
+  if (!trimmed) return false;
+  if (/^[EBGDAE]\|[-0-9hpb/\\~x]+/.test(trimmed)) return false;
+  const tokens = trimmed.split(/\s+/).filter(Boolean);
   if (!tokens.length) return false;
-  const chordRe = /^[A-G][#b]?(m|maj|min|dim|aug|sus|add)?[0-9+°()maj]*(\/[A-G][#b]?)?$/;
-  const chordCount = tokens.filter((t) => chordRe.test(t.replace(/[()[\],:;]/g, ''))).length;
-  return chordCount > 0 && chordCount / tokens.length >= 0.6;
+  const chordCount = tokens.filter((t) => isChordToken(t)).length;
+  return chordCount > 0 && chordCount / tokens.length >= 0.55;
 }
 
 function plainTextChartToHtml(text) {
-  const raw = String(text || '').replace(/\r\n/g, '\n');
+  const raw = stripZeroWidth(text).replace(/\r\n/g, '\n');
   if (/<pre[\s>]/i.test(raw)) {
     return stripAdPlaceholders(raw);
   }
@@ -158,10 +191,9 @@ function plainTextChartToHtml(text) {
       return escapeHtml(line);
     }
     return line.replace(/([^\s]+)/g, (tok) => {
-      const cleaned = tok.replace(/[()[\],:;]/g, '');
-      const chordRe = /^[A-G][#b]?(m|maj|min|dim|aug|sus|add)?[0-9+°()maj]*(\/[A-G][#b]?)?$/;
-      if (chordRe.test(cleaned)) {
-        return `<b>${escapeHtml(tok)}</b>`;
+      const { leading, core, trailing } = splitTokenAffixes(tok);
+      if (core && CHORD_TOKEN_RE.test(core)) {
+        return `${escapeHtml(leading)}<b>${escapeHtml(core)}</b>${escapeHtml(trailing)}`;
       }
       return escapeHtml(tok);
     });
@@ -1444,7 +1476,22 @@ function extractTxtMetadata(content, filename) {
   let artistName = '';
   let key = '';
 
-  if (filename.includes(' - ')) {
+  const formatFromSlug = (s) =>
+    String(s || '')
+      .replace(/[_-]+/g, ' ')
+      .trim()
+      .replace(/\s+/g, ' ')
+      .replace(/\b\w/g, (c) => c.toUpperCase());
+
+  if (filename.includes('@')) {
+    const atIdx = filename.indexOf('@');
+    const partA = filename.slice(0, atIdx).trim();
+    const partB = filename.slice(atIdx + 1).trim();
+    if (partA && partB) {
+      artistName = formatFromSlug(partA);
+      title = formatFromSlug(partB);
+    }
+  } else if (filename.includes(' - ')) {
     const [partA, ...rest] = filename.split(' - ');
     if (partA.trim() && rest.join(' - ').trim()) {
       artistName = partA.trim();
@@ -1452,7 +1499,7 @@ function extractTxtMetadata(content, filename) {
     }
   }
 
-  const lines = content.split(/\r?\n/).slice(0, 8);
+  const lines = stripZeroWidth(content).split(/\r?\n/).slice(0, 8);
   for (const rawLine of lines) {
     const line = rawLine.trim();
     if (!line) continue;
