@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cifras-filadelfia-v11';
+const CACHE_NAME = 'cifras-filadelfia-v12';
 const STATIC_ASSETS = [
   '/',
   '/manifest.webmanifest',

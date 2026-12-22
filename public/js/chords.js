@@ -14,23 +14,114 @@ export const NOTE_INDEX = {
   'A#': 10, Bb: 10, B: 11, Cb: 11,
 };
 
-export const CHORD_REGEX =
-  /^[A-G][#b]?(?:m|maj|min|dim|aug|sus|add|M)?[0-9+°()majminaddsusdimaug]*(?:\/[A-G][#b]?)?$/;
+export const KEY_OPTIONS_MAJOR = [
+  'C', 'Db', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B',
+];
+export const KEY_OPTIONS_MINOR = [
+  'Cm', 'C#m', 'Dm', 'Ebm', 'Em', 'Fm', 'F#m', 'Gm', 'G#m', 'Am', 'Bbm', 'Bm',
+];
+const FLAT_KEYS = new Set([
+  'F', 'Bb', 'Eb', 'Ab', 'Db', 'Gb',
+  'Dm', 'Gm', 'Cm', 'Fm', 'Bbm', 'Ebm',
+]);
 
-export function transposeNote(note, semitones) {
+export const CHORD_REGEX =
+  /^[A-G][#b]?(?:maj|min|dim|aug|sus|add|M|m)?(?:[0-9]+(?:[+#b°ºM\-/][0-9+#b°º\-]*)*(?:\([0-9+#b°º\-mM/a-z]+\))?|\([0-9+#b°º\-mM/a-z]+\))?(?:[+#°º])?(?:\/(?:[A-G][#b]?|[0-9]+[+#b\-]?))?$/;
+
+const SINGLE_CHORD_PARSE_RE =
+  /^([A-G][#b]?)((?:maj|min|dim|aug|sus|add|M|m)?(?:[0-9+#b°º\-M/()a-z]*))?$/;
+
+export function parseKeyName(raw) {
+  const s = String(raw || '').trim();
+  const m = s.match(/^([A-G][#b]?)(m(?!aj)|min)?/i);
+  if (!m) return null;
+  const rawRoot = m[1][0].toUpperCase() + (m[1].slice(1) || '');
+  const rootIdx = NOTE_INDEX[rawRoot];
+  if (rootIdx === undefined) return null;
+  const isMinor = Boolean(m[2]);
+  return {
+    root: rawRoot,
+    rootIdx,
+    isMinor,
+    display: `${rawRoot}${isMinor ? 'm' : ''}`,
+  };
+}
+
+export function shouldPreferFlat(keyName) {
+  const parsed = parseKeyName(keyName);
+  if (!parsed) return false;
+  if (FLAT_KEYS.has(parsed.display)) return true;
+  if (parsed.root.includes('b')) return true;
+  return false;
+}
+
+export function shortestTranspose(fromIdx, toIdx) {
+  const diff = ((toIdx - fromIdx) % 12 + 12) % 12;
+  return diff > 6 ? diff - 12 : diff;
+}
+
+export function transposeNote(note, semitones, preferFlat = null) {
   if (!semitones) return note;
   const idx = NOTE_INDEX[note];
   if (idx === undefined) return note;
   const next = (idx + (semitones % 12) + 12) % 12;
-  return note.includes('b') ? NOTES_FLAT[next] : NOTES_SHARP[next];
+  const useFlat = preferFlat === null ? note.includes('b') : Boolean(preferFlat);
+  return useFlat ? NOTES_FLAT[next] : NOTES_SHARP[next];
 }
 
-export function transposeChordText(text, semitones) {
+function splitOuterAffixes(tok) {
+  let core = String(tok || '');
+  let leading = '';
+  let trailing = '';
+  while (core && /^[([{,;:]/.test(core)) {
+    const ch = core[0];
+    if (ch === '(' && core.includes(')')) break;
+    leading += ch;
+    core = core.slice(1);
+  }
+  while (core && /[)\]},;:.´]$/.test(core)) {
+    const ch = core[core.length - 1];
+    if (ch === ')' && core.includes('(')) break;
+    trailing = ch + trailing;
+    core = core.slice(0, -1);
+  }
+  return { leading, core, trailing };
+}
+
+function transposeSingleChord(token, semitones, preferFlat = null) {
+  const { leading, core, trailing } = splitOuterAffixes(token);
+  if (!core) return token;
+
+  // Check for trailing slash bass note (e.g. Dm/C, Bm7(9)/A, Ab°/Bb)
+  // while leaving numeric slash alterations (e.g. E7(9)/5b, Bm7/5-) intact
+  let mainPart = core;
+  let bassNote = null;
+  const slashBass = core.match(/^(.*)\/([A-G][#b]?)$/);
+  if (slashBass) {
+    mainPart = slashBass[1];
+    bassNote = slashBass[2];
+  }
+
+  const m = mainPart.match(SINGLE_CHORD_PARSE_RE);
+  if (!m) return token;
+  const [, root, suffix = ''] = m;
+  // Guard against plain capitalized words (e.g. "Am" is valid chord, "Amor"/"Solo" are not)
+  const validSuffix =
+    !suffix ||
+    /^(?:maj|min|dim|aug|sus|add|M|m)?(?:[0-9+#b°º\-M/]*(?:\([0-9+#b°º\-mM/a-z]+\))?)*[0-9+#b°º\-M/]*$/.test(
+      suffix
+    );
+  if (!validSuffix) return token;
+
+  const newRoot = transposeNote(root, semitones, preferFlat);
+  const newBass = bassNote ? `/${transposeNote(bassNote, semitones, preferFlat)}` : '';
+  return `${leading}${newRoot}${suffix}${newBass}${trailing}`;
+}
+
+export function transposeChordText(text, semitones, preferFlat = null) {
   if (!semitones) return text;
-  return String(text || '').replace(
-    /(^|[^A-Za-z])([A-G][#b]?)(?=$|[^a-z])/g,
-    (_m, prefix, root) => `${prefix}${transposeNote(root, semitones)}`
-  );
+  const str = String(text || '');
+  return str.replace(/\S+/g, (tok) => transposeSingleChord(tok, semitones, preferFlat));
 }
 
 // Normaliza um acorde para consulta no dicionário
@@ -430,7 +521,7 @@ export function renderPianoDiagramSvg(chordSymbol) {
 }
 
 // Sanitiza HTML das cifras e transforma cada acorde em botão clicável para o diagrama
-export function buildInteractiveChordTree(rawHtml, semitones, onChordClick, hideChords = false) {
+export function buildInteractiveChordTree(rawHtml, semitones, onChordClick, hideChords = false, preferFlat = null) {
   const parser = new DOMParser();
   const parsed = parser.parseFromString(rawHtml || '', 'text/html');
   const allowed = new Set(['PRE', 'DIV', 'SPAN', 'B']);
@@ -443,7 +534,7 @@ export function buildInteractiveChordTree(rawHtml, semitones, onChordClick, hide
     if (hideChords) {
       return document.createTextNode('');
     }
-    const transposed = transposeChordText(text, semitones);
+    const transposed = transposeChordText(text, semitones, preferFlat);
     const cleaned = transposed.trim();
     const span = document.createElement('span');
     span.className = 'chord-token';

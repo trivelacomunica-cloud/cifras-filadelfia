@@ -1,8 +1,14 @@
 import {
   buildInteractiveChordTree,
+  KEY_OPTIONS_MAJOR,
+  KEY_OPTIONS_MINOR,
+  parseKeyName,
   renderGuitarDiagramSvg,
   renderPianoDiagramSvg,
+  shouldPreferFlat,
+  shortestTranspose,
   transposeChordText,
+  transposeNote,
 } from './chords.js';
 
 const STORAGE_KEYS = {
@@ -45,6 +51,7 @@ const state = {
   chromeHidden: false,
   autoScrolling: false,
   scrollPanelOpen: false,
+  keyPickerOpen: false,
   scrollCountdown: 0,
   deferredInstallPrompt: null,
   isInstalled: false,
@@ -330,6 +337,7 @@ function createDockIcon(name, size = 16) {
 function navigate(path, opts = {}) {
   stopAutoScroll();
   state.scrollPanelOpen = false;
+  state.keyPickerOpen = false;
   if (verseTimer) {
     clearInterval(verseTimer);
     verseTimer = null;
@@ -438,6 +446,8 @@ function syncChromeVisibility() {
   document.getElementById('songDockStack')?.classList.toggle('chrome-hidden', hidden);
   const panel = document.getElementById('autoScrollPanel');
   if (panel) panel.hidden = !state.scrollPanelOpen;
+  const keyPanel = document.getElementById('keyPickerPanel');
+  if (keyPanel) keyPanel.hidden = !state.keyPickerOpen;
 }
 
 // --- Shared Header & Site Drawer ---
@@ -2122,6 +2132,8 @@ async function renderSongPage(artistSlug, songSlug, eventSlug = null) {
         if (state.autoScrolling || state.scrollCountdown > 0) {
           stopAutoScroll();
           state.chromeHidden = false;
+        } else if (state.keyPickerOpen) {
+          state.keyPickerOpen = false;
         } else if (state.scrollPanelOpen) {
           state.scrollPanelOpen = false;
         } else {
@@ -2151,26 +2163,136 @@ async function renderSongPage(artistSlug, songSlug, eventSlug = null) {
     }
   }, { passive: true });
 
-  const toneLabel = el('span', { className: 'dock-tone' });
+  // Detect base key from song metadata or fallback to first chord in HTML
+  const detectFallbackKey = () => {
+    const m = String(song.html || '').match(/<b[^>]*>\s*([A-G][#b]?(?:m(?!aj))?)/);
+    return m ? parseKeyName(m[1]) : null;
+  };
+  const baseKeyInfo = parseKeyName(song.defaultTone) || detectFallbackKey() || parseKeyName('C');
+  const hasKnownKey = Boolean(parseKeyName(song.defaultTone) || detectFallbackKey());
+  const keyOptions = baseKeyInfo.isMinor ? KEY_OPTIONS_MINOR : KEY_OPTIONS_MAJOR;
+
+  const getActiveKeyName = () => {
+    const targetIdx = ((baseKeyInfo.rootIdx + state.transpose) % 12 + 12) % 12;
+    return keyOptions[targetIdx] || `${transposeNote(baseKeyInfo.root, state.transpose)}${baseKeyInfo.isMinor ? 'm' : ''}`;
+  };
+
+  const toneBtn = el('button', {
+    type: 'button',
+    className: 'dock-tone',
+    title: 'Escolher tom',
+    'aria-label': 'Escolher tom',
+    'aria-expanded': 'false',
+    onclick: () => {
+      state.keyPickerOpen = !state.keyPickerOpen;
+      if (state.keyPickerOpen && state.scrollPanelOpen) {
+        state.scrollPanelOpen = false;
+      }
+      syncKeyPickerState();
+      syncChromeVisibility();
+    },
+  });
+
+  const keyResetBtn = el('button', {
+    type: 'button',
+    className: 'key-picker-reset',
+    textContent: hasKnownKey ? `Original (${baseKeyInfo.display})` : 'Original',
+    onclick: () => {
+      state.transpose = 0;
+      state.keyPickerOpen = false;
+      refreshSheet();
+      syncChromeVisibility();
+    },
+  });
+
+  const keyButtons = keyOptions.map((keyName, idx) => {
+    const btn = el('button', {
+      type: 'button',
+      className: 'key-picker-btn',
+      textContent: keyName,
+      onclick: () => {
+        state.transpose = shortestTranspose(baseKeyInfo.rootIdx, idx);
+        state.keyPickerOpen = false;
+        refreshSheet();
+        syncChromeVisibility();
+      },
+    });
+    return { keyName, idx, btn };
+  });
+
+  const keyPickerPanel = el(
+    'section',
+    {
+      id: 'keyPickerPanel',
+      className: 'key-picker-panel',
+      'aria-label': 'Escolher tom',
+      hidden: !state.keyPickerOpen,
+    },
+    [
+      el('div', { className: 'key-picker-header' }, [
+        el('span', { className: 'key-picker-title', textContent: 'Escolher tom' }),
+        el('div', { className: 'key-picker-actions' }, [
+          keyResetBtn,
+          el('button', {
+            type: 'button',
+            className: 'key-picker-close',
+            'aria-label': 'Fechar seletor de tom',
+            textContent: '×',
+            onclick: () => {
+              state.keyPickerOpen = false;
+              syncKeyPickerState();
+              syncChromeVisibility();
+            },
+          }),
+        ]),
+      ]),
+      el(
+        'div',
+        { className: 'key-picker-grid' },
+        keyButtons.map((k) => k.btn)
+      ),
+    ]
+  );
+
+  const syncKeyPickerState = () => {
+    const activeIdx = ((baseKeyInfo.rootIdx + state.transpose) % 12 + 12) % 12;
+    const isOrig = ((state.transpose % 12) + 12) % 12 === 0;
+    toneBtn.setAttribute('aria-expanded', state.keyPickerOpen ? 'true' : 'false');
+    toneBtn.classList.toggle('is-open', state.keyPickerOpen);
+    toneBtn.classList.toggle('is-transposed', !isOrig);
+    keyResetBtn.classList.toggle('is-active', isOrig);
+    for (const item of keyButtons) {
+      item.btn.classList.toggle('is-active', item.idx === activeIdx);
+      item.btn.classList.toggle('is-original', item.idx === baseKeyInfo.rootIdx);
+    }
+  };
+
   const refreshSheet = () => {
+    const activeKeyName = getActiveKeyName();
+    const isOrig = ((state.transpose % 12) + 12) % 12 === 0;
+    const preferFlat = isOrig ? null : shouldPreferFlat(activeKeyName);
     sheetEl.style.fontSize = `${state.fontSize}px`;
     sheetEl.replaceChildren(
       buildInteractiveChordTree(
         song.html,
         state.transpose,
         (chord) => openChordDiagramModal(chord),
-        state.hideChords
+        state.hideChords,
+        preferFlat
       )
     );
-    const label = song.defaultTone
-      ? transposeChordText(song.defaultTone, state.transpose)
-      : state.transpose === 0
+    const label = hasKnownKey
+      ? isOrig
+        ? baseKeyInfo.display
+        : activeKeyName
+      : isOrig
       ? 'Orig'
       : `${state.transpose > 0 ? '+' : ''}${state.transpose}`;
-    toneLabel.textContent = label;
+    toneBtn.textContent = label;
     canvasEl.className = `song-canvas mode-${state.roleMode} ${
       state.viewMode === 'pocket' ? 'view-pocket' : ''
     } ${state.hideChords ? 'chords-hidden' : ''}`;
+    syncKeyPickerState();
     persistLastSong();
   };
 
@@ -2495,8 +2617,11 @@ async function renderSongPage(artistSlug, songSlug, eventSlug = null) {
       'aria-label': 'Rolagem automática',
       onclick: () => {
         if (!state.scrollPanelOpen) {
+          state.keyPickerOpen = false;
           state.scrollPanelOpen = true;
           autoScrollPanel.hidden = false;
+          syncKeyPickerState();
+          syncChromeVisibility();
           updateSliderFromScroll();
           startAutoScroll(true);
         } else if (state.autoScrolling || state.scrollCountdown > 0) {
@@ -2519,16 +2644,7 @@ async function renderSongPage(artistSlug, songSlug, eventSlug = null) {
         textContent: '−',
         onclick: () => { state.transpose -= 1; refreshSheet(); },
       }),
-      el(
-        'button',
-        {
-          type: 'button',
-          className: 'dock-tone',
-          title: 'Voltar ao tom original',
-          onclick: () => { state.transpose = 0; refreshSheet(); },
-        },
-        [toneLabel]
-      ),
+      toneBtn,
       el('button', {
         type: 'button',
         className: 'dock-key-btn',
@@ -2575,6 +2691,7 @@ async function renderSongPage(artistSlug, songSlug, eventSlug = null) {
   ]);
 
   const dockStack = el('div', { id: 'songDockStack', className: 'song-dock-stack' }, [
+    keyPickerPanel,
     autoScrollPanel,
     dock,
   ]);

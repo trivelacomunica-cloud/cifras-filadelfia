@@ -1727,8 +1727,144 @@ mark.hl {
   transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
 }
 
-.autoscroll-panel[hidden] {
+.autoscroll-panel[hidden],
+.key-picker-panel[hidden] {
   display: none;
+}
+
+/* Floating key picker popover */
+.key-picker-panel {
+  background: var(--dock-panel-bg);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--border-strong);
+  border-radius: 22px;
+  padding: 12px 14px 14px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transform-origin: bottom left;
+}
+
+.key-picker-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.key-picker-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.key-picker-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.key-picker-reset {
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--dock-btn-bg);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s, border-color 0.14s;
+}
+
+.key-picker-reset:hover {
+  background: var(--dock-btn-hover);
+  color: var(--text);
+}
+
+.key-picker-reset.is-active {
+  border-color: var(--dock-accent);
+  color: var(--dock-accent);
+}
+
+.key-picker-close {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--dock-btn-bg);
+  color: var(--text-muted);
+  font-size: 18px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+
+.key-picker-close:hover {
+  background: var(--dock-btn-hover);
+  color: var(--text);
+}
+
+.key-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.key-picker-btn {
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--dock-btn-bg);
+  color: var(--text);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.14s, border-color 0.14s, color 0.14s, transform 0.12s;
+}
+
+.key-picker-btn:hover {
+  background: var(--dock-btn-hover);
+  border-color: var(--border-strong);
+}
+
+.key-picker-btn:active {
+  transform: scale(0.95);
+}
+
+.key-picker-btn.is-original::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--dock-accent);
+  opacity: 0.75;
+}
+
+.key-picker-btn.is-active {
+  background: var(--dock-accent);
+  border-color: var(--dock-accent);
+  color: var(--dock-accent-ink);
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.28);
+}
+
+.key-picker-btn.is-active.is-original::after {
+  background: var(--dock-accent-ink);
 }
 
 .autoscroll-row {
@@ -1910,9 +2046,9 @@ mark.hl {
 }
 
 .dock-tone {
-  min-width: 28px;
+  min-width: 30px;
   height: 32px;
-  padding: 0 4px;
+  padding: 0 6px;
   border: 0;
   border-radius: 999px;
   background: transparent;
@@ -1925,11 +2061,18 @@ mark.hl {
   align-items: center;
   justify-content: center;
   white-space: nowrap;
-  transition: background 0.14s;
+  transition: background 0.14s, color 0.14s;
 }
 
-.dock-tone:hover {
+.dock-tone:hover,
+.dock-tone.is-open {
   background: var(--accent-soft);
+}
+
+.dock-tone.is-transposed {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
 }
 
 .dock-group {
@@ -2076,8 +2219,18 @@ mark.hl {
     font-size: 15px;
   }
   .dock-tone {
-    min-width: 22px;
-    padding: 0 2px;
+    min-width: 24px;
+    padding: 0 4px;
+    font-size: 12px;
+  }
+  .key-picker-panel {
+    padding: 10px 12px 12px;
+  }
+  .key-picker-grid {
+    gap: 5px;
+  }
+  .key-picker-btn {
+    height: 38px;
     font-size: 12px;
   }
   .dock-btn {
